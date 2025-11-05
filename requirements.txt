@@ -1,0 +1,7 @@
+opencv-python
+pillow
+numpy
+pandas
+pytesseract
+pdf2image
+PyYAML
